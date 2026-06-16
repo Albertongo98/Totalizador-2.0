@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+
+# Build artifacts
+build/
+dist/
+*.spec
+
+# Virtualenv
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
